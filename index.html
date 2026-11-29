@@ -49,7 +49,7 @@
       try { localStorage.setItem("salmon.pageLanguage", language); } catch {}
     };
     const loader = document.createElement("script");
-    loader.src = "964839890e68bc8112fb8e9be6fd9473.loader.js";
+    loader.src = "97803d8de07ba1b8a3a61489743c105f.loader.js";
     function showFailure(error) {
       console.error(error);
       progress.hidden = true;
@@ -59,9 +59,9 @@
     loader.onload = () => {
       if (!window.createUnityInstance) { showFailure("Unity loader unavailable"); return; }
       createUnityInstance(canvas, {
-        dataUrl: "b7499e29d269e1253879f8e1c8a0a3e0.data.unityweb",
+        dataUrl: "8874fa256994e0fbbc902a2b71ff2cdb.data.unityweb",
         frameworkUrl: "6f470376237c53607cac85a4747e8b49.framework.js.unityweb",
-        codeUrl: "9683673f273849ed66d49266f7629b46.wasm.unityweb",
+        codeUrl: "9a667341125f532e4f4ba23067eaa644.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DefaultCompany",
         productName: gameTitle,
